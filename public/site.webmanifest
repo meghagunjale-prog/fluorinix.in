@@ -1,0 +1,16 @@
+{
+  "name": "Fluorinix",
+  "short_name": "Fluorinix",
+  "description": "Modern digital solutions for tomorrow's businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#212529",
+  "theme_color": "#00D95D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "bca-vault",
+    "name": "BCA Vault",
+    "category": "Academic Platform",
+    "description": "A web-based academic management platform for organizing and managing educational resources.",
+    "features": [
+      "Educational resource organization",
+      "Secure MySQL data storage and retrieval",
+      "Object-Oriented Programming based architecture",
+      "Maintainable structure for future academic modules"
+    ],
+    "technologies": ["HTML5", "JavaScript", "PHP", "MySQL", "OOP"],
+    "github": "",
+    "liveDemo": "",
+    "timeline": "Academic project",
+    "status": "Completed",
+    "images": [],
+    "videos": []
+  },
+  {
+    "id": "sm-tours-packages",
+    "name": "SM Tours and Packages",
+    "category": "Travel Management",
+    "description": "A tours and travel management system created to streamline booking, packages, and operational data.",
+    "features": [
+      "Booking and package management",
+      "Structured database integration",
+      "Automated operational workflows",
+      "Improved data organization and reliability"
+    ],
+    "technologies": ["Java", "Database Management"],
+    "github": "",
+    "liveDemo": "",
+    "timeline": "Academic project",
+    "status": "Completed",
+    "images": [],
+    "videos": []
+  },
+  {
+    "id": "fluorinix-portfolio",
+    "name": "Fluorinix Digital Portfolio",
+    "category": "Brand Platform",
+    "description": "A premium animated portfolio platform for presenting Fluorinix services, projects, skills, and client contact channels.",
+    "features": [
+      "Universe of Code visual system",
+      "Static frontend content rendering",
+      "Portfolio project filters",
+      "Dark and light modes",
+      "Contact, WhatsApp, and SEO integration"
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript", "SEO"],
+    "github": "https://github.com/meghagunjale-prog",
+    "liveDemo": "https://fluorinix.in",
+    "timeline": "Brand website",
+    "status": "Active",
+    "images": ["assets/images/projects/fluorinix-portfolio-reference.jpeg"],
+    "videos": []
+  }
+]

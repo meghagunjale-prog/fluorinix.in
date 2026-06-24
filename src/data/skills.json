@@ -1,0 +1,127 @@
+[
+  {
+    "category": "Frontend",
+    "description": "Responsive, polished interfaces with strong interaction design.",
+    "items": [
+      {
+        "name": "HTML5",
+        "level": 92,
+        "icon": "fa-brands fa-html5"
+      },
+      {
+        "name": "CSS3",
+        "level": 88,
+        "icon": "fa-brands fa-css3-alt"
+      },
+      {
+        "name": "JavaScript",
+        "level": 86,
+        "icon": "fa-brands fa-js"
+      },
+      {
+        "name": "Responsive Design",
+        "level": 90,
+        "icon": "fa-solid fa-mobile-screen"
+      }
+    ]
+  },
+  {
+    "category": "Backend",
+    "description": "Server-side logic, APIs, and application architecture.",
+    "items": [
+      {
+        "name": "Node.js",
+        "level": 76,
+        "icon": "fa-brands fa-node-js"
+      },
+      {
+        "name": "Express",
+        "level": 72,
+        "icon": "fa-solid fa-server"
+      },
+      {
+        "name": "PHP",
+        "level": 78,
+        "icon": "fa-brands fa-php"
+      },
+      {
+        "name": "Java",
+        "level": 80,
+        "icon": "fa-brands fa-java"
+      }
+    ]
+  },
+  {
+    "category": "Database",
+    "description": "Reliable data modeling, querying, and management.",
+    "items": [
+      {
+        "name": "MySQL",
+        "level": 84,
+        "icon": "fa-solid fa-database"
+      },
+      {
+        "name": "MongoDB",
+        "level": 68,
+        "icon": "fa-solid fa-leaf"
+      },
+      {
+        "name": "Database Design",
+        "level": 82,
+        "icon": "fa-solid fa-diagram-project"
+      }
+    ]
+  },
+  {
+    "category": "Cloud and Delivery",
+    "description": "Deployment-ready thinking for performance and scalability.",
+    "items": [
+      {
+        "name": "AWS",
+        "level": 64,
+        "icon": "fa-brands fa-aws"
+      },
+      {
+        "name": "Azure",
+        "level": 58,
+        "icon": "fa-brands fa-microsoft"
+      },
+      {
+        "name": "Cloud Computing",
+        "level": 68,
+        "icon": "fa-solid fa-cloud"
+      },
+      {
+        "name": "Performance Optimization",
+        "level": 80,
+        "icon": "fa-solid fa-gauge-high"
+      }
+    ]
+  },
+  {
+    "category": "Freelance Services",
+    "description": "Practical delivery skills for business-ready projects.",
+    "items": [
+      {
+        "name": "Corporate Websites",
+        "level": 90,
+        "icon": "fa-solid fa-building"
+      },
+      {
+        "name": "Admin Dashboards",
+        "level": 84,
+        "icon": "fa-solid fa-chart-line"
+      },
+      {
+        "name": "E-Commerce",
+        "level": 76,
+        "icon": "fa-solid fa-cart-shopping"
+      },
+      {
+        "name": "UI/UX Optimization",
+        "level": 82,
+        "icon": "fa-solid fa-wand-magic-sparkles"
+      }
+    ]
+  }
+]

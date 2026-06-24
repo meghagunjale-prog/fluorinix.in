@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fluorinix icon">
+  <rect width="64" height="64" rx="8" fill="#212529"/>
+  <path d="M15 48V16h35v8H25v6h20v8H25v10H15Z" fill="#00D95D"/>
+  <path d="M41 48 30 34h10l11 14H41Z" fill="#0ABDC6"/>
+</svg>

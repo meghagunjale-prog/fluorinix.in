@@ -1,0 +1,94 @@
+{
+  "brand": {
+    "name": "FLUORINIX",
+    "domain": "Fluorinix.in",
+    "tagline": "Innovating Beyond Code",
+    "motto": "Code | Create | Innovate",
+    "heroLine": "Building Modern Digital Solutions for Tomorrow's Businesses"
+  },
+  "founder": {
+    "name": "Megha Ramchandra Gunjale",
+    "title": "Full-Stack Developer | Software Engineer | Freelance Web Developer",
+    "titles": [
+      "Full-Stack Developer",
+      "Software Engineer",
+      "Freelance Web Developer",
+      "Digital Solutions Builder"
+    ],
+    "profilePhoto": "",
+    "resumePdf": "",
+    "email": "meghagunjale@gmail.com",
+    "phone": "+91 7249059978",
+    "whatsapp": "917249059978",
+    "location": "Karvenagar, Pune, Maharashtra, India",
+    "mapsQuery": "Karvenagar, Pune, Maharashtra, India"
+  },
+  "summary": "Fluorinix is a modern software development and digital solutions brand founded by Megha Ramchandra Gunjale. The brand delivers scalable, secure, and high-performance digital products for businesses, startups, and individuals through clean engineering, responsive design, performance optimization, and user-focused experiences.",
+  "objective": "To empower businesses and individuals with innovative, reliable, and future-ready digital solutions that accelerate growth and digital transformation.",
+  "vision": "To establish Fluorinix as a trusted global technology brand recognized for innovation, technical excellence, and meaningful digital impact.",
+  "story": "Fluorinix began with a simple engineering belief: ideas deserve digital products that feel reliable, refined, and ready to grow. Megha combines full-stack development, database design, and user-centric thinking to transform concepts into useful software experiences.",
+  "services": [
+    "Full-Stack Web Development",
+    "Custom Software Development",
+    "Business and Corporate Websites",
+    "Portfolio and Personal Branding Websites",
+    "Dashboard and Admin Panel Development",
+    "E-Commerce Solutions",
+    "API Integration and Database Design",
+    "UI/UX Design and Optimization",
+    "Website Maintenance and Performance Enhancement",
+    "Technical Consulting and Digital Solutions"
+  ],
+  "socials": {
+    "linkedin": "http://www.linkedin.com/in/megha-gunjale-221173362",
+    "github": "https://github.com/meghagunjale-prog",
+    "instagram": "https://www.instagram.com/gunjale_megha",
+    "fiverr": "",
+    "upwork": ""
+  },
+  "stats": [
+    {
+      "label": "Core Services",
+      "value": 10,
+      "suffix": "+"
+    },
+    {
+      "label": "Featured Projects",
+      "value": 3,
+      "suffix": "+"
+    },
+    {
+      "label": "Tech Domains",
+      "value": 6,
+      "suffix": "+"
+    },
+    {
+      "label": "Client Focus",
+      "value": 100,
+      "suffix": "%"
+    }
+  ],
+  "journey": [
+    {
+      "year": "Foundation",
+      "title": "Fluorinix Brand Launch",
+      "description": "Created a focused software development identity for full-stack web development, custom software, and digital solutions."
+    },
+    {
+      "year": "Engineering",
+      "title": "Project-First Development",
+      "description": "Built academic, business, database, and management systems with clean code and scalable architecture."
+    },
+    {
+      "year": "Growth",
+      "title": "Global Freelance Readiness",
+      "description": "Positioned Fluorinix to serve startups, businesses, and individuals with future-ready web and software products."
+    }
+  ],
+  "achievements": [
+    "Founded Fluorinix as a modern software development and digital solutions brand.",
+    "Built BCA Vault using HTML5, JavaScript, PHP, and MySQL.",
+    "Developed SM Tours and Packages using Java and database management.",
+    "Established a service portfolio across websites, dashboards, e-commerce, APIs, UI/UX, and maintenance."
+  ]
+}

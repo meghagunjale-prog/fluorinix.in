@@ -1,0 +1,44 @@
+[
+  {
+    "type": "Founder",
+    "role": "Founder and Full-Stack Developer",
+    "company": "Fluorinix",
+    "period": "Present",
+    "location": "Pune, Maharashtra, India",
+    "summary": "Founded Fluorinix to deliver modern software development, web development, dashboards, API integrations, and digital consulting services.",
+    "highlights": [
+      "Defined a service portfolio for startups, businesses, and individuals.",
+      "Created a brand foundation around scalable, secure, and user-focused digital products.",
+      "Built public positioning for international freelancing clients and employers."
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript", "PHP", "Java", "MySQL", "UI/UX"]
+  },
+  {
+    "type": "Freelancing",
+    "role": "Freelance Web Developer",
+    "company": "Independent Projects",
+    "period": "Ongoing",
+    "location": "Remote",
+    "summary": "Develops websites, portfolios, business pages, dashboards, and custom digital systems for practical business use cases.",
+    "highlights": [
+      "Focuses on responsive design and performance.",
+      "Builds maintainable data-driven systems.",
+      "Supports API integration, database design, and website enhancement."
+    ],
+    "technologies": ["HTML5", "CSS3", "JavaScript", "MySQL"]
+  },
+  {
+    "type": "Team Project",
+    "role": "Software Developer",
+    "company": "Academic and Management Systems",
+    "period": "Project Work",
+    "location": "Maharashtra, India",
+    "summary": "Contributed to academic and business management projects with database-backed application logic and structured workflows.",
+    "highlights": [
+      "Implemented academic resource management in BCA Vault.",
+      "Developed travel package management workflows for SM Tours and Packages.",
+      "Applied object-oriented and database management principles."
+    ],
+    "technologies": ["PHP", "MySQL", "Java", "Database Management"]
+  }
+]

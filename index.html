@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#00D95D" />
+    <meta name="description" content="Fluorinix is a modern software development and digital solutions brand founded by Megha Ramchandra Gunjale, building scalable websites, software systems, dashboards, APIs, and digital products." />
+    <meta name="keywords" content="Fluorinix, Megha Ramchandra Gunjale, full stack developer, freelance web developer, software engineer, Pune developer, custom software development, portfolio website" />
+    <meta name="author" content="Fluorinix" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://fluorinix.in/" />
+    <link rel="manifest" href="public/site.webmanifest" />
+    <link rel="icon" href="public/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://fluorinix.in/" />
+    <meta property="og:title" content="Fluorinix | Innovating Beyond Code" />
+    <meta property="og:description" content="Premium full-stack software engineering, websites, dashboards, e-commerce, APIs, and digital solutions by Fluorinix." />
+    <meta property="og:image" content="https://fluorinix.in/public/og-image.svg" />
+    <meta property="og:site_name" content="Fluorinix" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fluorinix | Innovating Beyond Code" />
+    <meta name="twitter:description" content="Modern digital solutions for tomorrow's businesses." />
+    <meta name="twitter:image" content="https://fluorinix.in/public/og-image.svg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Fluorinix",
+        "url": "https://fluorinix.in/",
+        "slogan": "Innovating Beyond Code",
+        "founder": {
+          "@type": "Person",
+          "name": "Megha Ramchandra Gunjale",
+          "jobTitle": "Full-Stack Developer | Software Engineer | Freelance Web Developer",
+          "sameAs": [
+            "http://www.linkedin.com/in/megha-gunjale-221173362",
+            "https://github.com/meghagunjale-prog",
+            "https://www.instagram.com/gunjale_megha"
+          ]
+        },
+        "email": "mailto:meghagunjale@gmail.com",
+        "telephone": "+91-7249059978",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Karvenagar",
+          "addressRegion": "Pune, Maharashtra",
+          "addressCountry": "IN"
+        },
+        "areaServed": "Worldwide"
+      }
+    </script>
+
+    <title>Fluorinix | Innovating Beyond Code</title>
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-ring"></div>
+      <p>FLUORINIX SYSTEM ONLINE</p>
+    </div>
+
+    <div class="universe" aria-hidden="true">
+      <div class="nebula"></div>
+      <canvas id="starCanvas"></canvas>
+      <div class="code-particles" id="codeParticles"></div>
+    </div>
+
+    <header class="site-nav">
+      <a class="brand" href="#home" aria-label="Fluorinix home">
+        <span class="brand-icon"><i class="fa-solid fa-code"></i></span>
+        <span data-brand-name>FLUORINIX</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="icon-button menu-button" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section-shell hero" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-brand-motto>Code | Create | Innovate</p>
+          <h1 data-brand-title>FLUORINIX</h1>
+          <div class="hero-title">
+            <span data-brand-tagline>Innovating Beyond Code</span>
+            <span class="typewriter" id="typewriter"></span>
+          </div>
+          <p class="hero-summary" data-hero-summary></p>
+          <div class="hero-actions" id="heroActions"></div>
+          <div class="stats-grid" id="statsGrid"></div>
+        </div>
+
+        <div class="profile-visual reveal">
+          <div class="profile-card">
+            <div class="profile-media" id="profileMedia"></div>
+            <div class="terminal">
+              <span>$ fluorinix --launch</span>
+              <span>status: future-ready</span>
+              <span>stack: html + css + javascript</span>
+            </div>
+          </div>
+          <span class="floating-tech tech-1"><i class="fa-brands fa-html5"></i></span>
+          <span class="floating-tech tech-2"><i class="fa-brands fa-css3-alt"></i></span>
+          <span class="floating-tech tech-3"><i class="fa-brands fa-js"></i></span>
+          <span class="floating-tech tech-4"><i class="fa-brands fa-php"></i></span>
+          <span class="floating-tech tech-5"><i class="fa-brands fa-java"></i></span>
+          <span class="floating-tech tech-6"><i class="fa-solid fa-database"></i></span>
+        </div>
+      </section>
+
+      <section class="section-shell" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Fluorinix</p>
+          <h2>Modern software solutions with a founder-led engineering mindset.</h2>
+          <p>A focused software development brand built around clean engineering, reliable delivery, and useful digital products.</p>
+        </div>
+        <div class="about-grid" id="aboutGrid"></div>
+        <div class="service-cloud reveal" id="serviceCloud"></div>
+        <div class="journey-timeline reveal" id="journeyTimeline"></div>
+      </section>
+
+      <section class="section-shell" id="skills">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Skill Matrix</p>
+          <h2>A balanced full-stack toolkit.</h2>
+          <p>Frontend precision, backend logic, database strength, and cloud-ready delivery for modern digital products.</p>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </section>
+
+      <section class="section-shell" id="portfolio">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Digital products built for clarity and scale.</h2>
+          <p>Project stories with features, stacks, timelines, media galleries, and direct links for review.</p>
+        </div>
+        <div class="filter-row reveal" id="projectFilters"></div>
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+      </section>
+
+      <section class="section-shell" id="experience">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>A timeline shaped by real systems.</h2>
+          <p>Founder work, freelance readiness, team projects, and practical software delivery experience.</p>
+        </div>
+        <div class="experience-timeline" id="experienceTimeline"></div>
+      </section>
+
+      <section class="section-shell" id="education">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education</p>
+          <h2>Learning path and verified growth.</h2>
+          <p>Academic foundation, certificates, and achievements connected to software engineering and full-stack development.</p>
+        </div>
+        <div class="education-grid" id="educationGrid"></div>
+      </section>
+
+      <section class="section-shell" id="testimonials">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trust signals for future clients.</h2>
+          <p>A client review area prepared for verified ratings, business outcomes, and freelance trust signals.</p>
+        </div>
+        <div id="testimonialsGrid"></div>
+      </section>
+
+      <section class="section-shell" id="pricing">
+        <div class="section-heading center reveal">
+          <p class="eyebrow">Pricing</p>
+          <h2>Transparent service packages.</h2>
+          <p>Flexible pricing for startups, businesses, and individuals. Every package includes clean code, responsive design, and reliable delivery.</p>
+        </div>
+        <div class="pricing-grid" id="pricingGrid"></div>
+        <p class="pricing-note reveal">All prices are in INR and serve as starting guides. Final cost depends on project scope, features, and timeline. <a href="#contact">Contact for a custom quote.</a></p>
+      </section>
+
+      <section class="section-shell" id="resume">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Resume</p>
+          <h2>Founder profile ready for clients and employers.</h2>
+          <p>A concise founder resume for clients, employers, and collaboration partners.</p>
+        </div>
+        <div class="resume-layout reveal" id="resumeLayout"></div>
+      </section>
+
+      <section class="section-shell" id="studio">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Portfolio Studio</p>
+          <h2>Manage the content system.</h2>
+          <p>Structured source content for the Fluorinix profile, services, project records, and proof assets.</p>
+        </div>
+        <div class="manager-shell reveal" id="managerShell"></div>
+      </section>
+
+      <section class="section-shell" id="contact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Start a build with Fluorinix.</h2>
+          <p>Direct channels for project inquiries, freelance work, business websites, dashboards, and consulting.</p>
+        </div>
+        <div class="contact-grid" id="contactGrid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="siteFooter"></footer>
+    <div class="modal-backdrop" id="projectModal" aria-hidden="true"></div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
